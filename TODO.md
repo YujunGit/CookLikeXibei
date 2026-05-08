@@ -1,90 +1,128 @@
 # CookLikeXibei 开发指引与待办清单
 
-本文档作为后续开发的**流程说明**与**可勾选待办**，随项目推进自行更新勾选状态与条目。
+本文档是项目推进的单一待办来源。当前项目意图：把菜谱扫图核对成可信 Markdown 母稿，再拆分为可检索、可部署的开源菜谱分享站。
 
 ---
 
-## 阶段一：仓库与工程骨架
+## 当前事实
 
-- 初始化 `package.json`（`type: "module"`，脚本含 `docs:dev` / `docs:build` / `build`）
-- 安装 VitePress 为开发依赖，确认 Node 版本（建议 ≥ 18）
-- 确定文档根目录方案（推荐：`recipes/` 为 Markdown 根，`.vitepress` 在仓库根；或整站置于子目录，二选一后写进本文档「结构约定」）
-- 添加 `.gitignore`（`node_modules`、构建产物、本地环境文件等）
-- 撰写根目录 `README.md`：项目简介、非官方声明、资料来源说明、本地运行命令、贡献方式
-
----
-
-## 阶段二：内容与目录约定
-
-- 在 `recipes/`（或选定根）下创建 `index.md` 首页与 `about.md`（免责声明、贡献指南摘要）
-- 按西贝公开菜谱的实际结构划分分类目录（例如 `recipes/categories/面食/` 等，名称以扫图为准再迭代）
-- 定稿**单篇菜谱模板**（frontmatter 字段：`title`、`source`、`source_ref`（对应 `Original/` 文件名）、`category`、`tags`、`updated` 等）
-- 从 `Original/P1-5.jpg` 起逐张核对，将菜品转写为 Markdown（先完成少量篇目以验证模板）
-- 约定配图存放位置（如 `public/images/`）及在正文中的引用路径
+- [x] `Original/` 已存在本地分页 JPG 扫图。
+- [x] `Original/` 已在 `.gitignore` 中声明不入库，仅作本地核对来源。
+- [x] `RECIPE.md` 已按 `Original/*.jpg` 核对为全册转写母稿。
+- [x] 站点文档根固定为 `docs/`。
+- [x] 已从 `Original/` 裁切菜品与制作流程素材，输出到 `docs/public/images/recipes/`。
+- [ ] VitePress 工程骨架尚未初始化。
+- [ ] `RECIPE.md` 尚未拆分为独立菜谱页面。
 
 ---
 
-## 阶段三：VitePress 配置与主题
+## 阶段一：工程骨架
 
-- 配置 `.vitepress/config.ts`：`lang: 'zh-CN'`、`title`、`description`、`srcDir`（若使用子目录）、`cleanUrls`（按需）
-- 配置 `themeConfig`：导航、侧栏（初期可手写；菜品增多后再考虑生成脚本）
-- 开启本地搜索 `search.provider: 'local'`（按需）
-- 在 `.vitepress/theme/custom.css` 中完成**独立**视觉规范（色板、字体、间距），与参考项目无关联命名
-- （可选）`theme/index.ts` 注册自定义组件或布局
-
----
-
-## 阶段四：原始素材与仓库策略
-
-- 决定 `Original/` 策略：**公开仓库包含扫图** / **仅本地或 LFS** / **不入库仅个人备份**（三选一，并在 README 中说明）
-- 若扫图体积大：评估 Git LFS 或仅上传压缩图至 `public/`
-- 在 `about.md` 或 README 中说明公开资料的合理使用与勘误渠道（Issue 等）
+- [ ] 初始化 `package.json`，使用 `type: "module"`。
+- [ ] 添加脚本：`docs:dev`、`docs:build`、`build`（`build` 可代理到 `docs:build`）。
+- [ ] 安装 VitePress 为开发依赖，确认 Node 版本建议为 18 以上。
+- [x] 补强 `.gitignore`，覆盖 `node_modules`、构建产物、本地环境文件、Vercel 本地目录等。
+- [ ] 撰写根目录 `README.md`：项目简介、非官方声明、资料来源说明、本地运行命令、贡献方式。
 
 ---
 
-## 阶段五：构建与 Vercel 部署
+## 阶段二：内容迁移与目录约定
 
-- 本地执行 `npm run build`，确认 VitePress **实际输出目录**（常见为 `.vitepress/dist` 或 `recipes/.vitepress/dist`，以构建日志为准）
-- 在仓库根添加 `vercel.json`：`buildCommand`、`outputDirectory`、`installCommand` 与上一步一致
-- 将仓库推送到 GitHub（或 Vercel 支持的 Git 托管）
-- 在 Vercel 新建项目并导入仓库；Framework 选 Other / Vite，以 `vercel.json` 为准
-- 验证生产域名：首页、内链、静态图、搜索（若启用）
-- （可选）配置自定义域名与 HTTPS
-
----
-
-## 阶段六：维护与扩展
-
-- 菜品数量增加后：评估用脚本生成侧栏/索引（保持与当前 `config` 结构兼容）
-- 建立简单贡献规范：如何新增菜谱、如何标注 `source_ref`
-- 定期对照 `Original/` 扫图修订正文错误（在 frontmatter 更新 `updated`）
-
----
-
-## 结构约定（填完后作为单一事实来源）
-
-> 在阶段一、二完成后，把最终路径写在这里，避免多人或日后自己混淆。
-
-
-| 项目             | 路径或说明                       |
-| -------------- | --------------------------- |
-| Markdown 文档根   | *待填：例如 `recipes/`*          |
-| VitePress 配置目录 | *待填：例如 仓库根 `.vitepress/`*   |
-| 构建输出目录         | *待填：以 `npm run build` 日志为准* |
-| 原始扫图目录         | `Original/`（已存在分页 JPG）      |
-| 站点配图目录         | *待填：例如 `public/images/`*    |
-
+- [x] 保留根目录 `RECIPE.md` 作为核对母稿，不直接作为最终站点内容结构。
+- [x] 建立 `docs/index.md`、`docs/about.md`、`docs/recipes/index.md`、`docs/reference/index.md` 骨架。
+- [ ] 定稿单篇菜谱 frontmatter：
+  - `title`
+  - `slug`
+  - `category`
+  - `tags`
+  - `source_ref`（如 `Original/P1-5.jpg`，仅文本引用）
+  - `source_pages`（如 `1-5`）
+  - `updated`
+  - `confidence`（如 `checked` / `needs-review`）
+- [ ] 从 `RECIPE.md` 拆分 2-3 篇菜谱试运行模板，优先选择内容完整且短的篇目。
+- [ ] 根据试运行结果确定菜谱页固定章节顺序：出品、解冻/预处理、切配、调料/半成品、出餐、保存/禁忌。
+- [ ] 批量拆分剩余菜谱到 `docs/recipes/`。
+- [ ] 在 `docs/recipes/index.md` 维护菜品索引；后续可改为脚本生成。
+- [x] 生成菜谱图片素材索引 `docs/reference/image-assets.md` 和机器可读清单 `docs/public/images/recipes/assets.json`。
 
 ---
 
-## 快速命令备忘（骨架就绪后替换为实际脚本名）
+## 阶段三：内容质量门槛
+
+- [ ] 每篇菜谱必须保留 `source_ref` 和 `source_pages`。
+- [ ] 每篇菜谱必须标注“非官方整理，以原扫图为准”。
+- [ ] 对明显门店/商用设备参数保留原文语境，不改写成家庭版建议。
+- [ ] 对不确定字词使用 `confidence: needs-review`，并在正文标注“待复核”。
+- [ ] 拆分后对照 `RECIPE.md` 做一次标题、克数、温度、时间的抽样复核。
+- [ ] 避免站点正文直接引用 `Original/` 图片路径，因为该目录不入库。
+
+---
+
+## 阶段四：VitePress 配置与主题
+
+- [ ] 配置 `.vitepress/config.ts`：`lang: 'zh-CN'`、`title`、`description`、`srcDir: 'docs'`。
+- [ ] 配置 `themeConfig`：导航、侧栏、社交链接（如有）。
+- [ ] 开启本地搜索：`search.provider: 'local'`。
+- [ ] 在 `.vitepress/theme/custom.css` 中完成独立视觉规范，避免与参考项目共享命名。
+- [ ] 初期侧栏可手写；菜品数量稳定后再评估自动生成脚本。
+
+---
+
+## 阶段五：原始素材与公开策略
+
+- [x] `Original/` 策略：仅本地保留，不入公开仓库。
+- [ ] 在 `README.md` 和 `docs/about.md` 说明：公开站不托管原始扫图，只保留来源文件名和页码引用。
+- [ ] 若未来需要展示图片，另建可公开的压缩图目录，例如 `docs/public/images/` 或 `public/source-thumbs/`，不要直接暴露 `Original/`。
+- [x] 当前网站素材使用 `docs/public/images/recipes/`，由 `scripts/extract-recipe-assets.mjs` 从本地 `Original/` 重新生成。
+- [ ] 建立勘误渠道说明：Issue / PR 需注明菜品名、`source_ref`、`source_pages`、建议修改。
+
+---
+
+## 阶段六：构建与 Vercel 部署
+
+- [ ] 本地执行 `npm run build`，确认实际输出目录。
+- [ ] 添加 `vercel.json`，使 `buildCommand`、`outputDirectory`、`installCommand` 与实际脚本一致。
+- [ ] 推送到 GitHub 或 Vercel 支持的 Git 托管。
+- [ ] 在 Vercel 新建项目并导入仓库；Framework 可选 Other / Vite，以 `vercel.json` 为准。
+- [ ] 验证生产域名：首页、内链、静态图、搜索。
+- [ ] 可选：配置自定义域名与 HTTPS。
+
+---
+
+## 阶段七：维护与扩展
+
+- [ ] 菜品数量稳定后，评估脚本生成侧栏和索引。
+- [ ] 建立贡献规范：如何新增菜谱、如何标注 `source_ref`、如何处理不确定字词。
+- [ ] 定期对照本地 `Original/` 修订正文错误，并更新 frontmatter 的 `updated`。
+- [ ] 保持 `RECIPE.md` 与拆分页面的关系清晰：母稿用于核对，站点页面用于发布。
+
+---
+
+## 结构约定
+
+| 项目 | 路径或说明 |
+|---|---|
+| 核对母稿 | `RECIPE.md` |
+| VitePress 文档根 | `docs/` |
+| VitePress 配置目录 | 仓库根 `.vitepress/` |
+| 构建输出目录 | 待 `npm run build` 后确认，预期为 `.vitepress/dist` |
+| 原始扫图目录 | `Original/`，仅本地保留，不入库 |
+| 站点配图目录 | `docs/public/images/`（未来如需公开图片） |
+| 菜谱页面目录 | `docs/recipes/` |
+| 说明/参考页面目录 | `docs/reference/` |
+
+---
+
+## 快速命令备忘
+
+骨架就绪后以实际 `package.json` 为准：
 
 ```bash
 npm install
-npm run docs:dev    # 本地预览，端口以终端提示为准
-npm run docs:build  # 或 npm run build，与 package.json 保持一致
+npm run docs:dev
+npm run docs:build
 ```
 
 ---
 
-*最后更新：可在每次大改动后改日期，便于协作者了解文档新鲜度。*
+最后更新：2026-05-08
