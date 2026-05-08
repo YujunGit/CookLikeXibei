@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+
+# 原始扫图暂不纳入版本库（仅本地保留）
+Original/
