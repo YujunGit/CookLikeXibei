@@ -1,5 +1,18 @@
 .DS_Store
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+dist/
+.vitepress/cache/
+.vitepress/dist/
+.vercel/
 
 # 原始扫图暂不纳入版本库（仅本地保留）
 Original/

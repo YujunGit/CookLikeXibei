@@ -4,13 +4,19 @@
 
 ---
 
+## 分支说明
+
+- **`feature/recipe-image-tiles`**：包含从 `Original/` 裁切小图的全部产物（`docs/public/images/recipes/**/tiles/*.jpg`）、`assets.json`，以及 `scripts/extract-recipe-assets.mjs` 与 `docs/reference/image-*.md` 等说明文档。迭代切图逻辑请在该分支进行。
+- **`cursor/recipe-md-and-todo-updates`（本分支）**：主线文档与母稿，不跟踪上述切图脚本与二进制图。
+
+---
+
 ## 当前事实
 
 - [x] `Original/` 已存在本地分页 JPG 扫图。
 - [x] `Original/` 已在 `.gitignore` 中声明不入库，仅作本地核对来源。
 - [x] `RECIPE.md` 已按 `Original/*.jpg` 核对为全册转写母稿。
-- [x] 站点文档根固定为 `docs/`。
-- [x] 已从 `Original/` 裁切菜品与制作流程素材，输出到 `docs/public/images/recipes/`。
+- [x] 站点文档根固定为 `docs/`（本分支含首页、说明、菜谱索引与参考资料入口）。
 - [ ] VitePress 工程骨架尚未初始化。
 - [ ] `RECIPE.md` 尚未拆分为独立菜谱页面。
 
@@ -43,7 +49,12 @@
 - [ ] 根据试运行结果确定菜谱页固定章节顺序：出品、解冻/预处理、切配、调料/半成品、出餐、保存/禁忌。
 - [ ] 批量拆分剩余菜谱到 `docs/recipes/`。
 - [ ] 在 `docs/recipes/index.md` 维护菜品索引；后续可改为脚本生成。
-- [x] 生成菜谱图片素材索引 `docs/reference/image-assets.md` 和机器可读清单 `docs/public/images/recipes/assets.json`。
+
+### 切图与配图（在 `feature/recipe-image-tiles` 分支）
+
+- [ ] 对照 `feature/recipe-image-tiles` 分支内 `docs/reference/image-coverage.md`：为缺页补 `crops` 或写入 `INTENTIONAL_PAGE_SKIP`。
+- [ ] 统一母稿 `RECIPE.md`、裁切 `slug`/菜名、未来 VitePress 路由三处命名。
+- [ ] 本地在该分支执行 `node scripts/extract-recipe-assets.mjs` 生成或更新 JPG。
 
 ---
 
@@ -72,8 +83,7 @@
 
 - [x] `Original/` 策略：仅本地保留，不入公开仓库。
 - [ ] 在 `README.md` 和 `docs/about.md` 说明：公开站不托管原始扫图，只保留来源文件名和页码引用。
-- [ ] 若未来需要展示图片，另建可公开的压缩图目录，例如 `docs/public/images/` 或 `public/source-thumbs/`，不要直接暴露 `Original/`。
-- [x] 当前网站素材使用 `docs/public/images/recipes/`，由 `scripts/extract-recipe-assets.mjs` 从本地 `Original/` 重新生成。
+- [ ] 若未来需要展示图片，使用 `feature/recipe-image-tiles` 分支产出或另建可公开的压缩图目录，不要直接暴露 `Original/`。
 - [ ] 建立勘误渠道说明：Issue / PR 需注明菜品名、`source_ref`、`source_pages`、建议修改。
 
 ---
@@ -107,9 +117,9 @@
 | VitePress 配置目录 | 仓库根 `.vitepress/` |
 | 构建输出目录 | 待 `npm run build` 后确认，预期为 `.vitepress/dist` |
 | 原始扫图目录 | `Original/`，仅本地保留，不入库 |
-| 站点配图目录 | `docs/public/images/`（未来如需公开图片） |
 | 菜谱页面目录 | `docs/recipes/` |
 | 说明/参考页面目录 | `docs/reference/` |
+| 切图脚本与公开配图 | 见分支 `feature/recipe-image-tiles` |
 
 ---
 
@@ -125,4 +135,4 @@ npm run docs:build
 
 ---
 
-最后更新：2026-05-08
+最后更新：2026-05-10
