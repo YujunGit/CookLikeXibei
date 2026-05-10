@@ -2,6 +2,8 @@
 
 本目录用于放置菜谱模板、术语说明和资料索引。
 
+- [本 feature 分支职责说明](./BRANCH-scope)
+
 ## 图片与素材
 
 - [菜谱图片流水线说明](./image-pipeline)（裁切、分类、`assets.json` 字段）
