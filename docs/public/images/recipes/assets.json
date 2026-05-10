@@ -1,0 +1,5427 @@
+[
+  {
+    "recipe": "草原嫩烤羊排",
+    "slug": "cao-yuan-nen-kao-yang-pai",
+    "section": "出品与切配",
+    "note": "成品图、餐具说明、白洋葱条切配图。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 2,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 2,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 2,
+    "regionBox": {
+      "x": 55,
+      "y": 430,
+      "width": 585,
+      "height": 390
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1406,
+      "width": 585,
+      "height": 195
+    },
+    "path": "/images/recipes/cao-yuan-nen-kao-yang-pai/tiles/01-output-and-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "草原嫩烤羊排",
+    "slug": "cao-yuan-nen-kao-yang-pai",
+    "section": "出品与切配",
+    "note": "成品图、餐具说明、白洋葱条切配图。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 2,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 2,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 2,
+    "regionBox": {
+      "x": 55,
+      "y": 430,
+      "width": 585,
+      "height": 390
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1601,
+      "width": 585,
+      "height": 195
+    },
+    "path": "/images/recipes/cao-yuan-nen-kao-yang-pai/tiles/01-output-and-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "草原嫩烤羊排",
+    "slug": "cao-yuan-nen-kao-yang-pai",
+    "section": "烤制出餐",
+    "note": "刷玉米糊、改刀装盘、铁板出餐流程图。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-cook-and-plate",
+    "groupFilename": "02-cook-and-plate.jpg",
+    "split": {
+      "rows": 2,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 2,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 3,
+    "regionBox": {
+      "x": 55,
+      "y": 470,
+      "width": 585,
+      "height": 350
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2421,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/cao-yuan-nen-kao-yang-pai/tiles/02-cook-and-plate-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "草原嫩烤羊排",
+    "slug": "cao-yuan-nen-kao-yang-pai",
+    "section": "烤制出餐",
+    "note": "刷玉米糊、改刀装盘、铁板出餐流程图。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-cook-and-plate",
+    "groupFilename": "02-cook-and-plate.jpg",
+    "split": {
+      "rows": 2,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 2,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 3,
+    "regionBox": {
+      "x": 55,
+      "y": 470,
+      "width": 585,
+      "height": 350
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2596,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/cao-yuan-nen-kao-yang-pai/tiles/02-cook-and-plate-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "出品解冻与切配",
+    "note": "成品图、解冻示意、白洋葱圈切配、红油面糊表。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 4,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 650
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3092,
+      "width": 585,
+      "height": 162
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/01-output-thaw-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "出品解冻与切配",
+    "note": "成品图、解冻示意、白洋葱圈切配、红油面糊表。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 4,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 650
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3254,
+      "width": 585,
+      "height": 162
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/01-output-thaw-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "出品解冻与切配",
+    "note": "成品图、解冻示意、白洋葱圈切配、红油面糊表。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 4,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 650
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3416,
+      "width": 585,
+      "height": 162
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/01-output-thaw-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "出品解冻与切配",
+    "note": "成品图、解冻示意、白洋葱圈切配、红油面糊表。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 4,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 650
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3578,
+      "width": 585,
+      "height": 162
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/01-output-thaw-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "辣版出餐",
+    "note": "辣版烤箱预热、擦水刷料、撒料、面糊、烤制和装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "02-spicy-process",
+    "groupFilename": "02-spicy-process.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 5,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4002,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/02-spicy-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "辣版出餐",
+    "note": "辣版烤箱预热、擦水刷料、撒料、面糊、烤制和装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "02-spicy-process",
+    "groupFilename": "02-spicy-process.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 5,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4154,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/02-spicy-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "辣版出餐",
+    "note": "辣版烤箱预热、擦水刷料、撒料、面糊、烤制和装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "02-spicy-process",
+    "groupFilename": "02-spicy-process.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 5,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4306,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/02-spicy-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "辣版出餐",
+    "note": "辣版烤箱预热、擦水刷料、撒料、面糊、烤制和装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "02-spicy-process",
+    "groupFilename": "02-spicy-process.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 5,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4458,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/02-spicy-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "辣版出餐",
+    "note": "辣版烤箱预热、擦水刷料、撒料、面糊、烤制和装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "02-spicy-process",
+    "groupFilename": "02-spicy-process.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P1-5.jpg",
+    "source_page": 5,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4610,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/02-spicy-process-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "免辣版出餐",
+    "note": "免辣版孜然椒盐、投料、刷油、调味、装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "03-mild-process",
+    "groupFilename": "03-mild-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 6,
+    "regionBox": {
+      "x": 55,
+      "y": 105,
+      "width": 585,
+      "height": 750
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 105,
+      "width": 585,
+      "height": 187
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/03-mild-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "免辣版出餐",
+    "note": "免辣版孜然椒盐、投料、刷油、调味、装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "03-mild-process",
+    "groupFilename": "03-mild-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 6,
+    "regionBox": {
+      "x": 55,
+      "y": 105,
+      "width": 585,
+      "height": 750
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 292,
+      "width": 585,
+      "height": 187
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/03-mild-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "免辣版出餐",
+    "note": "免辣版孜然椒盐、投料、刷油、调味、装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "03-mild-process",
+    "groupFilename": "03-mild-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 6,
+    "regionBox": {
+      "x": 55,
+      "y": 105,
+      "width": 585,
+      "height": 750
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 479,
+      "width": 585,
+      "height": 187
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/03-mild-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱香烤鱼",
+    "slug": "cong-xiang-kao-yu",
+    "section": "免辣版出餐",
+    "note": "免辣版孜然椒盐、投料、刷油、调味、装盘流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "process",
+    "group": "03-mild-process",
+    "groupFilename": "03-mild-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 6,
+    "regionBox": {
+      "x": 55,
+      "y": 105,
+      "width": 585,
+      "height": 750
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 666,
+      "width": 585,
+      "height": 187
+    },
+    "path": "/images/recipes/cong-xiang-kao-yu/tiles/03-mild-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "出品解冻与整理",
+    "note": "成品图、解冻标准、整理羊肉串和烤炉设置。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 7,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 600
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1141,
+      "width": 585,
+      "height": 150
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/01-output-thaw-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "出品解冻与整理",
+    "note": "成品图、解冻标准、整理羊肉串和烤炉设置。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 7,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 600
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1291,
+      "width": 585,
+      "height": 150
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/01-output-thaw-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "出品解冻与整理",
+    "note": "成品图、解冻标准、整理羊肉串和烤炉设置。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 7,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 600
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1441,
+      "width": 585,
+      "height": 150
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/01-output-thaw-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "出品解冻与整理",
+    "note": "成品图、解冻标准、整理羊肉串和烤炉设置。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "mixed",
+    "group": "01-output-thaw-prep",
+    "groupFilename": "01-output-thaw-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 7,
+    "regionBox": {
+      "x": 55,
+      "y": 165,
+      "width": 585,
+      "height": 600
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1591,
+      "width": 585,
+      "height": 150
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/01-output-thaw-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "现烤馕流程",
+    "note": "烤炉预热、撒面粉、拉伸馕坯、烤馕、刷羊油和储存。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-nang-process",
+    "groupFilename": "02-nang-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 8,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2046,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/02-nang-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "现烤馕流程",
+    "note": "烤炉预热、撒面粉、拉伸馕坯、烤馕、刷羊油和储存。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-nang-process",
+    "groupFilename": "02-nang-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 8,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2231,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/02-nang-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "现烤馕流程",
+    "note": "烤炉预热、撒面粉、拉伸馕坯、烤馕、刷羊油和储存。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-nang-process",
+    "groupFilename": "02-nang-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 8,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2416,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/02-nang-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "现烤馕流程",
+    "note": "烤炉预热、撒面粉、拉伸馕坯、烤馕、刷羊油和储存。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "02-nang-process",
+    "groupFilename": "02-nang-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 8,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2601,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/02-nang-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "羊肉串烤制",
+    "note": "羊肉串烤炉预热、烤制、撒料、馕改刀和出餐流程。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "03-skewer-process",
+    "groupFilename": "03-skewer-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 9,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3057,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/03-skewer-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "羊肉串烤制",
+    "note": "羊肉串烤炉预热、烤制、撒料、馕改刀和出餐流程。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "03-skewer-process",
+    "groupFilename": "03-skewer-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 9,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3232,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/03-skewer-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "羊肉串烤制",
+    "note": "羊肉串烤炉预热、烤制、撒料、馕改刀和出餐流程。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "03-skewer-process",
+    "groupFilename": "03-skewer-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 9,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3407,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/03-skewer-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "一把羊肉串配现烤馕",
+    "slug": "yang-rou-chuan-pei-xian-kao-nang",
+    "section": "羊肉串烤制",
+    "note": "羊肉串烤炉预热、烤制、撒料、馕改刀和出餐流程。",
+    "categoryId": "lamb-grill",
+    "categoryLabel": "牛羊肉·烤",
+    "assetKind": "process",
+    "group": "03-skewer-process",
+    "groupFilename": "03-skewer-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 9,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3582,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/yang-rou-chuan-pei-xian-kao-nang/tiles/03-skewer-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "嫩烤 DHA 大黄鱼",
+    "slug": "nen-kao-dha-da-huang-yu",
+    "section": "出品与烤制",
+    "note": "成品图、解冻、投料、空气炸锅烤制和浇汁出餐流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-process",
+    "groupFilename": "01-output-and-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 10,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 690
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4072,
+      "width": 585,
+      "height": 172
+    },
+    "path": "/images/recipes/nen-kao-dha-da-huang-yu/tiles/01-output-and-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "嫩烤 DHA 大黄鱼",
+    "slug": "nen-kao-dha-da-huang-yu",
+    "section": "出品与烤制",
+    "note": "成品图、解冻、投料、空气炸锅烤制和浇汁出餐流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-process",
+    "groupFilename": "01-output-and-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 10,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 690
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4244,
+      "width": 585,
+      "height": 172
+    },
+    "path": "/images/recipes/nen-kao-dha-da-huang-yu/tiles/01-output-and-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "嫩烤 DHA 大黄鱼",
+    "slug": "nen-kao-dha-da-huang-yu",
+    "section": "出品与烤制",
+    "note": "成品图、解冻、投料、空气炸锅烤制和浇汁出餐流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-process",
+    "groupFilename": "01-output-and-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 10,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 690
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4416,
+      "width": 585,
+      "height": 172
+    },
+    "path": "/images/recipes/nen-kao-dha-da-huang-yu/tiles/01-output-and-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "嫩烤 DHA 大黄鱼",
+    "slug": "nen-kao-dha-da-huang-yu",
+    "section": "出品与烤制",
+    "note": "成品图、解冻、投料、空气炸锅烤制和浇汁出餐流程。",
+    "categoryId": "seafood-grill",
+    "categoryLabel": "水产·烤",
+    "assetKind": "mixed",
+    "group": "01-output-and-process",
+    "groupFilename": "01-output-and-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P5-10.jpg",
+    "source_page": 10,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 690
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4588,
+      "width": 585,
+      "height": 172
+    },
+    "path": "/images/recipes/nen-kao-dha-da-huang-yu/tiles/01-output-and-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "出品与小料",
+    "note": "一代店、三代店、外卖成品图和小料切配图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 11,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/01-output-and-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "出品与小料",
+    "note": "一代店、三代店、外卖成品图和小料切配图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 11,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 325,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/01-output-and-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "出品与小料",
+    "note": "一代店、三代店、外卖成品图和小料切配图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 11,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 490,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/01-output-and-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "出品与小料",
+    "note": "一代店、三代店、外卖成品图和小料切配图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "01-output-and-prep",
+    "groupFilename": "01-output-and-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 11,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 655,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/01-output-and-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "酸皮加热与储存",
+    "note": "速冻酸皮加热、冷鲜酸皮储存、一代店出餐表。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "02-heating-storage",
+    "groupFilename": "02-heating-storage.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 13,
+    "regionBox": {
+      "x": 55,
+      "y": 115,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2065,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/02-heating-storage-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "酸皮加热与储存",
+    "note": "速冻酸皮加热、冷鲜酸皮储存、一代店出餐表。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "02-heating-storage",
+    "groupFilename": "02-heating-storage.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 13,
+    "regionBox": {
+      "x": 55,
+      "y": 115,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2217,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/02-heating-storage-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "酸皮加热与储存",
+    "note": "速冻酸皮加热、冷鲜酸皮储存、一代店出餐表。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "02-heating-storage",
+    "groupFilename": "02-heating-storage.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 13,
+    "regionBox": {
+      "x": 55,
+      "y": 115,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2369,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/02-heating-storage-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "酸皮加热与储存",
+    "note": "速冻酸皮加热、冷鲜酸皮储存、一代店出餐表。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "02-heating-storage",
+    "groupFilename": "02-heating-storage.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 13,
+    "regionBox": {
+      "x": 55,
+      "y": 115,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2521,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/02-heating-storage-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "酸皮加热与储存",
+    "note": "速冻酸皮加热、冷鲜酸皮储存、一代店出餐表。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "mixed",
+    "group": "02-heating-storage",
+    "groupFilename": "02-heating-storage.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 13,
+    "regionBox": {
+      "x": 55,
+      "y": 115,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2673,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/02-heating-storage-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "堂食出餐标准",
+    "note": "螺纹碗、螺纹圆碗出餐标准和三代店出餐图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "product",
+    "group": "03-dine-in-plating",
+    "groupFilename": "03-dine-in-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 14,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3021,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/03-dine-in-plating-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "堂食出餐标准",
+    "note": "螺纹碗、螺纹圆碗出餐标准和三代店出餐图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "product",
+    "group": "03-dine-in-plating",
+    "groupFilename": "03-dine-in-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 14,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3177,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/03-dine-in-plating-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "堂食出餐标准",
+    "note": "螺纹碗、螺纹圆碗出餐标准和三代店出餐图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "product",
+    "group": "03-dine-in-plating",
+    "groupFilename": "03-dine-in-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 14,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3333,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/03-dine-in-plating-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "堂食出餐标准",
+    "note": "螺纹碗、螺纹圆碗出餐标准和三代店出餐图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "product",
+    "group": "03-dine-in-plating",
+    "groupFilename": "03-dine-in-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 14,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3489,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/03-dine-in-plating-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "堂食出餐标准",
+    "note": "螺纹碗、螺纹圆碗出餐标准和三代店出餐图。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "product",
+    "group": "03-dine-in-plating",
+    "groupFilename": "03-dine-in-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 14,
+    "regionBox": {
+      "x": 55,
+      "y": 95,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3645,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/03-dine-in-plating-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "外卖与收市储存",
+    "note": "外卖出餐、速冻酸皮应急加热、收市储存说明。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "process",
+    "group": "04-takeout-storage",
+    "groupFilename": "04-takeout-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 15,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 640
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4021,
+      "width": 585,
+      "height": 160
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/04-takeout-storage-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "外卖与收市储存",
+    "note": "外卖出餐、速冻酸皮应急加热、收市储存说明。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "process",
+    "group": "04-takeout-storage",
+    "groupFilename": "04-takeout-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 15,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 640
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4181,
+      "width": 585,
+      "height": 160
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/04-takeout-storage-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "外卖与收市储存",
+    "note": "外卖出餐、速冻酸皮应急加热、收市储存说明。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "process",
+    "group": "04-takeout-storage",
+    "groupFilename": "04-takeout-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 15,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 640
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4341,
+      "width": 585,
+      "height": 160
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/04-takeout-storage-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "西贝面筋",
+    "slug": "xi-bei-mian-jin",
+    "section": "外卖与收市储存",
+    "note": "外卖出餐、速冻酸皮应急加热、收市储存说明。",
+    "categoryId": "cold-starch",
+    "categoryLabel": "凉菜·面点",
+    "assetKind": "process",
+    "group": "04-takeout-storage",
+    "groupFilename": "04-takeout-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P11-15.jpg",
+    "source_page": 15,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 640
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4501,
+      "width": 585,
+      "height": 160
+    },
+    "path": "/images/recipes/xi-bei-mian-jin/tiles/04-takeout-storage-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "出品与清洗",
+    "note": "多种葱油蔬菜成品图和蔬菜清洗流程。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "mixed",
+    "group": "01-output-cleaning",
+    "groupFilename": "01-output-cleaning.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 16,
+    "regionBox": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/01-output-cleaning-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "出品与清洗",
+    "note": "多种葱油蔬菜成品图和蔬菜清洗流程。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "mixed",
+    "group": "01-output-cleaning",
+    "groupFilename": "01-output-cleaning.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 16,
+    "regionBox": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 40,
+      "y": 287,
+      "width": 610,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/01-output-cleaning-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "出品与清洗",
+    "note": "多种葱油蔬菜成品图和蔬菜清洗流程。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "mixed",
+    "group": "01-output-cleaning",
+    "groupFilename": "01-output-cleaning.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 16,
+    "regionBox": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 40,
+      "y": 439,
+      "width": 610,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/01-output-cleaning-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "出品与清洗",
+    "note": "多种葱油蔬菜成品图和蔬菜清洗流程。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "mixed",
+    "group": "01-output-cleaning",
+    "groupFilename": "01-output-cleaning.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 16,
+    "regionBox": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 40,
+      "y": 591,
+      "width": 610,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/01-output-cleaning-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "出品与清洗",
+    "note": "多种葱油蔬菜成品图和蔬菜清洗流程。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "mixed",
+    "group": "01-output-cleaning",
+    "groupFilename": "01-output-cleaning.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 16,
+    "regionBox": {
+      "x": 40,
+      "y": 135,
+      "width": 610,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 40,
+      "y": 743,
+      "width": 610,
+      "height": 152
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/01-output-cleaning-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "改刀",
+    "note": "蔬菜改刀标准表和罗马生菜、奶白菜等改刀图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "02-cutting",
+    "groupFilename": "02-cutting.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 17,
+    "regionBox": {
+      "x": 45,
+      "y": 165,
+      "width": 600,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 45,
+      "y": 1140,
+      "width": 600,
+      "height": 180
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/02-cutting-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "改刀",
+    "note": "蔬菜改刀标准表和罗马生菜、奶白菜等改刀图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "02-cutting",
+    "groupFilename": "02-cutting.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 17,
+    "regionBox": {
+      "x": 45,
+      "y": 165,
+      "width": 600,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 45,
+      "y": 1320,
+      "width": 600,
+      "height": 180
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/02-cutting-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "改刀",
+    "note": "蔬菜改刀标准表和罗马生菜、奶白菜等改刀图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "02-cutting",
+    "groupFilename": "02-cutting.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 17,
+    "regionBox": {
+      "x": 45,
+      "y": 165,
+      "width": 600,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 45,
+      "y": 1500,
+      "width": 600,
+      "height": 180
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/02-cutting-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "改刀",
+    "note": "蔬菜改刀标准表和罗马生菜、奶白菜等改刀图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "02-cutting",
+    "groupFilename": "02-cutting.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 17,
+    "regionBox": {
+      "x": 45,
+      "y": 165,
+      "width": 600,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 45,
+      "y": 1680,
+      "width": 600,
+      "height": 180
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/02-cutting-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "烫制出餐",
+    "note": "烫制、装盘、浇汁出餐流程图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "03-blanching-plating",
+    "groupFilename": "03-blanching-plating.jpg",
+    "split": {
+      "rows": 3,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 3,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 19,
+    "regionBox": {
+      "x": 55,
+      "y": 250,
+      "width": 585,
+      "height": 560
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3176,
+      "width": 585,
+      "height": 186
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/03-blanching-plating-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "烫制出餐",
+    "note": "烫制、装盘、浇汁出餐流程图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "03-blanching-plating",
+    "groupFilename": "03-blanching-plating.jpg",
+    "split": {
+      "rows": 3,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 3,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 19,
+    "regionBox": {
+      "x": 55,
+      "y": 250,
+      "width": 585,
+      "height": 560
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3362,
+      "width": 585,
+      "height": 186
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/03-blanching-plating-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "葱油蔬菜系列",
+    "slug": "cong-you-shu-cai",
+    "section": "烫制出餐",
+    "note": "烫制、装盘、浇汁出餐流程图。",
+    "categoryId": "veg-scallion",
+    "categoryLabel": "蔬菜·葱油",
+    "assetKind": "process",
+    "group": "03-blanching-plating",
+    "groupFilename": "03-blanching-plating.jpg",
+    "split": {
+      "rows": 3,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 3,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 19,
+    "regionBox": {
+      "x": 55,
+      "y": 250,
+      "width": 585,
+      "height": 560
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3548,
+      "width": 585,
+      "height": 186
+    },
+    "path": "/images/recipes/cong-you-shu-cai/tiles/03-blanching-plating-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "出品切配与牛肉压制",
+    "note": "成品图、葱蒜土豆切配、牛肉条回热压制和分份。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "mixed",
+    "group": "01-output-prep-pressure",
+    "groupFilename": "01-output-prep-pressure.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 20,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 810
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 4031,
+      "width": 595,
+      "height": 162
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/01-output-prep-pressure-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "出品切配与牛肉压制",
+    "note": "成品图、葱蒜土豆切配、牛肉条回热压制和分份。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "mixed",
+    "group": "01-output-prep-pressure",
+    "groupFilename": "01-output-prep-pressure.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 20,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 810
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 4193,
+      "width": 595,
+      "height": 162
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/01-output-prep-pressure-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "出品切配与牛肉压制",
+    "note": "成品图、葱蒜土豆切配、牛肉条回热压制和分份。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "mixed",
+    "group": "01-output-prep-pressure",
+    "groupFilename": "01-output-prep-pressure.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 20,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 810
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 4355,
+      "width": 595,
+      "height": 162
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/01-output-prep-pressure-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "出品切配与牛肉压制",
+    "note": "成品图、葱蒜土豆切配、牛肉条回热压制和分份。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "mixed",
+    "group": "01-output-prep-pressure",
+    "groupFilename": "01-output-prep-pressure.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 20,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 810
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 4517,
+      "width": 595,
+      "height": 162
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/01-output-prep-pressure-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "出品切配与牛肉压制",
+    "note": "成品图、葱蒜土豆切配、牛肉条回热压制和分份。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "mixed",
+    "group": "01-output-prep-pressure",
+    "groupFilename": "01-output-prep-pressure.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P15-20.jpg",
+    "source_page": 20,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 810
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 4679,
+      "width": 595,
+      "height": 162
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/01-output-prep-pressure-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "回热与出餐",
+    "note": "牛肉条回热、压制、收汁和出餐流程。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "process",
+    "group": "02-reheat-cook-plate",
+    "groupFilename": "02-reheat-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 21,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 152
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/02-reheat-cook-plate-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "回热与出餐",
+    "note": "牛肉条回热、压制、收汁和出餐流程。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "process",
+    "group": "02-reheat-cook-plate",
+    "groupFilename": "02-reheat-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 21,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 282,
+      "width": 595,
+      "height": 152
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/02-reheat-cook-plate-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "回热与出餐",
+    "note": "牛肉条回热、压制、收汁和出餐流程。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "process",
+    "group": "02-reheat-cook-plate",
+    "groupFilename": "02-reheat-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 21,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 434,
+      "width": 595,
+      "height": 152
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/02-reheat-cook-plate-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "回热与出餐",
+    "note": "牛肉条回热、压制、收汁和出餐流程。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "process",
+    "group": "02-reheat-cook-plate",
+    "groupFilename": "02-reheat-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 21,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 586,
+      "width": 595,
+      "height": 152
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/02-reheat-cook-plate-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "牛肉土豆条",
+    "slug": "niu-rou-tu-dou-tiao",
+    "section": "回热与出餐",
+    "note": "牛肉条回热、压制、收汁和出餐流程。",
+    "categoryId": "stew-noodle",
+    "categoryLabel": "炖菜·主食",
+    "assetKind": "process",
+    "group": "02-reheat-cook-plate",
+    "groupFilename": "02-reheat-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 21,
+    "regionBox": {
+      "x": 50,
+      "y": 130,
+      "width": 595,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 738,
+      "width": 595,
+      "height": 152
+    },
+    "path": "/images/recipes/niu-rou-tu-dou-tiao/tiles/02-reheat-cook-plate-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出品与切配",
+    "note": "成品图、冷笋、豆腐、蒜苗、山药切配图。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 22,
+    "regionBox": {
+      "x": 50,
+      "y": 150,
+      "width": 595,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 1126,
+      "width": 595,
+      "height": 182
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/01-output-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出品与切配",
+    "note": "成品图、冷笋、豆腐、蒜苗、山药切配图。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 22,
+    "regionBox": {
+      "x": 50,
+      "y": 150,
+      "width": 595,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 1308,
+      "width": 595,
+      "height": 182
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/01-output-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出品与切配",
+    "note": "成品图、冷笋、豆腐、蒜苗、山药切配图。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 22,
+    "regionBox": {
+      "x": 50,
+      "y": 150,
+      "width": 595,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 1490,
+      "width": 595,
+      "height": 182
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/01-output-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出品与切配",
+    "note": "成品图、冷笋、豆腐、蒜苗、山药切配图。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 22,
+    "regionBox": {
+      "x": 50,
+      "y": 150,
+      "width": 595,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 1672,
+      "width": 595,
+      "height": 182
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/01-output-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "半成品处理",
+    "note": "蒸河虾粒、蒸山药块和鸡汤兑制流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "02-prep-components",
+    "groupFilename": "02-prep-components.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 23,
+    "regionBox": {
+      "x": 50,
+      "y": 120,
+      "width": 595,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 2071,
+      "width": 595,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/02-prep-components-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "半成品处理",
+    "note": "蒸河虾粒、蒸山药块和鸡汤兑制流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "02-prep-components",
+    "groupFilename": "02-prep-components.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 23,
+    "regionBox": {
+      "x": 50,
+      "y": 120,
+      "width": 595,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 2251,
+      "width": 595,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/02-prep-components-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "半成品处理",
+    "note": "蒸河虾粒、蒸山药块和鸡汤兑制流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "02-prep-components",
+    "groupFilename": "02-prep-components.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 23,
+    "regionBox": {
+      "x": 50,
+      "y": 120,
+      "width": 595,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 2431,
+      "width": 595,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/02-prep-components-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "半成品处理",
+    "note": "蒸河虾粒、蒸山药块和鸡汤兑制流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "mixed",
+    "group": "02-prep-components",
+    "groupFilename": "02-prep-components.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 23,
+    "regionBox": {
+      "x": 50,
+      "y": 120,
+      "width": 595,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 50,
+      "y": 2611,
+      "width": 595,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/02-prep-components-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出餐",
+    "note": "投料、焖制和砂锅出餐流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "process",
+    "group": "03-cook-plate",
+    "groupFilename": "03-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 24,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3047,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/03-cook-plate-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出餐",
+    "note": "投料、焖制和砂锅出餐流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "process",
+    "group": "03-cook-plate",
+    "groupFilename": "03-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 24,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3227,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/03-cook-plate-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出餐",
+    "note": "投料、焖制和砂锅出餐流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "process",
+    "group": "03-cook-plate",
+    "groupFilename": "03-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 24,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3407,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/03-cook-plate-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "鸡汤白玉山药炖豆腐",
+    "slug": "ji-tang-bai-yu-shan-yao-dun-dou-fu",
+    "section": "出餐",
+    "note": "投料、焖制和砂锅出餐流程。",
+    "categoryId": "soup-stew",
+    "categoryLabel": "汤羹·炖",
+    "assetKind": "process",
+    "group": "03-cook-plate",
+    "groupFilename": "03-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 24,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3587,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/ji-tang-bai-yu-shan-yao-dun-dou-fu/tiles/03-cook-plate-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "出品与切配",
+    "note": "成品图、料水、大葱花、香葱花切配图。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 25,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4052,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/01-output-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "出品与切配",
+    "note": "成品图、料水、大葱花、香葱花切配图。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 25,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4232,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/01-output-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "出品与切配",
+    "note": "成品图、料水、大葱花、香葱花切配图。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 25,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4412,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/01-output-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "出品与切配",
+    "note": "成品图、料水、大葱花、香葱花切配图。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P21-25.jpg",
+    "source_page": 25,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4592,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/01-output-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "炒制出餐",
+    "note": "鸡蛋打散、升油温、炒制和出餐流程。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 26,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/02-cook-plate-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "炒制出餐",
+    "note": "鸡蛋打散、升油温、炒制和出餐流程。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 26,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 285,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/02-cook-plate-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "炒制出餐",
+    "note": "鸡蛋打散、升油温、炒制和出餐流程。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 26,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 470,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/02-cook-plate-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油炒鸡蛋",
+    "slug": "hu-ma-you-chao-ji-dan",
+    "section": "炒制出餐",
+    "note": "鸡蛋打散、升油温、炒制和出餐流程。",
+    "categoryId": "egg",
+    "categoryLabel": "蛋品",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 26,
+    "regionBox": {
+      "x": 55,
+      "y": 100,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 655,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/hu-ma-you-chao-ji-dan/tiles/02-cook-plate-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "出品与番茄去皮",
+    "note": "夜面鱼鱼、挂面成品图和番茄油炸去皮流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "mixed",
+    "group": "01-output-tomato-peel",
+    "groupFilename": "01-output-tomato-peel.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 27,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1125,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/01-output-tomato-peel-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "出品与番茄去皮",
+    "note": "夜面鱼鱼、挂面成品图和番茄油炸去皮流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "mixed",
+    "group": "01-output-tomato-peel",
+    "groupFilename": "01-output-tomato-peel.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 27,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1300,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/01-output-tomato-peel-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "出品与番茄去皮",
+    "note": "夜面鱼鱼、挂面成品图和番茄油炸去皮流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "mixed",
+    "group": "01-output-tomato-peel",
+    "groupFilename": "01-output-tomato-peel.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 27,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1475,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/01-output-tomato-peel-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "出品与番茄去皮",
+    "note": "夜面鱼鱼、挂面成品图和番茄油炸去皮流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "mixed",
+    "group": "01-output-tomato-peel",
+    "groupFilename": "01-output-tomato-peel.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 27,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 700
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1650,
+      "width": 585,
+      "height": 175
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/01-output-tomato-peel-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "番茄处理与酸汤熬制",
+    "note": "果蔬去皮、番茄改刀分份和酸汤熬制流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "02-tomato-soup-process",
+    "groupFilename": "02-tomato-soup-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 28,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2080,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/02-tomato-soup-process-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "番茄处理与酸汤熬制",
+    "note": "果蔬去皮、番茄改刀分份和酸汤熬制流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "02-tomato-soup-process",
+    "groupFilename": "02-tomato-soup-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 28,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2265,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/02-tomato-soup-process-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "番茄处理与酸汤熬制",
+    "note": "果蔬去皮、番茄改刀分份和酸汤熬制流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "02-tomato-soup-process",
+    "groupFilename": "02-tomato-soup-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 28,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2450,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/02-tomato-soup-process-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "番茄处理与酸汤熬制",
+    "note": "果蔬去皮、番茄改刀分份和酸汤熬制流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "02-tomato-soup-process",
+    "groupFilename": "02-tomato-soup-process.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 28,
+    "regionBox": {
+      "x": 55,
+      "y": 130,
+      "width": 585,
+      "height": 740
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2635,
+      "width": 585,
+      "height": 185
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/02-tomato-soup-process-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "鱼鱼出餐",
+    "note": "夜面鱼鱼回温、熬制和装入餐具出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "03-yu-yu-plating",
+    "groupFilename": "03-yu-yu-plating.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 29,
+    "regionBox": {
+      "x": 55,
+      "y": 245,
+      "width": 585,
+      "height": 620
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3171,
+      "width": 585,
+      "height": 155
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/03-yu-yu-plating-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "鱼鱼出餐",
+    "note": "夜面鱼鱼回温、熬制和装入餐具出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "03-yu-yu-plating",
+    "groupFilename": "03-yu-yu-plating.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 29,
+    "regionBox": {
+      "x": 55,
+      "y": 245,
+      "width": 585,
+      "height": 620
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3326,
+      "width": 585,
+      "height": 155
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/03-yu-yu-plating-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "鱼鱼出餐",
+    "note": "夜面鱼鱼回温、熬制和装入餐具出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "03-yu-yu-plating",
+    "groupFilename": "03-yu-yu-plating.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 29,
+    "regionBox": {
+      "x": 55,
+      "y": 245,
+      "width": 585,
+      "height": 620
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3481,
+      "width": 585,
+      "height": 155
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/03-yu-yu-plating-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "鱼鱼出餐",
+    "note": "夜面鱼鱼回温、熬制和装入餐具出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "03-yu-yu-plating",
+    "groupFilename": "03-yu-yu-plating.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 29,
+    "regionBox": {
+      "x": 55,
+      "y": 245,
+      "width": 585,
+      "height": 620
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3636,
+      "width": 585,
+      "height": 155
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/03-yu-yu-plating-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "挂面出餐",
+    "note": "荷包蛋蒸制、挂面煮制、酸汤加热和浇汤出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "04-noodle-plating",
+    "groupFilename": "04-noodle-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 30,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4021,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/04-noodle-plating-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "挂面出餐",
+    "note": "荷包蛋蒸制、挂面煮制、酸汤加热和浇汤出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "04-noodle-plating",
+    "groupFilename": "04-noodle-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 30,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4173,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/04-noodle-plating-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "挂面出餐",
+    "note": "荷包蛋蒸制、挂面煮制、酸汤加热和浇汤出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "04-noodle-plating",
+    "groupFilename": "04-noodle-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 30,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4325,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/04-noodle-plating-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "挂面出餐",
+    "note": "荷包蛋蒸制、挂面煮制、酸汤加热和浇汤出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "04-noodle-plating",
+    "groupFilename": "04-noodle-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 30,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4477,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/04-noodle-plating-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "番茄酸汤夜面鱼鱼 / 挂面",
+    "slug": "fan-qie-suan-tang-ye-mian-yu-yu-gua-mian",
+    "section": "挂面出餐",
+    "note": "荷包蛋蒸制、挂面煮制、酸汤加热和浇汤出餐流程。",
+    "categoryId": "noodle",
+    "categoryLabel": "面食·酸汤",
+    "assetKind": "process",
+    "group": "04-noodle-plating",
+    "groupFilename": "04-noodle-plating.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P26-30.jpg",
+    "source_page": 30,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 760
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4629,
+      "width": 585,
+      "height": 152
+    },
+    "path": "/images/recipes/fan-qie-suan-tang-ye-mian-yu-yu-gua-mian/tiles/04-noodle-plating-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出品与原料预处理",
+    "note": "成品图、葡萄干回软、蔓越莓改刀、蜂蜜水和金瓜泥回热。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 31,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/01-output-prep-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出品与原料预处理",
+    "note": "成品图、葡萄干回软、蔓越莓改刀、蜂蜜水和金瓜泥回热。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 31,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 322,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/01-output-prep-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出品与原料预处理",
+    "note": "成品图、葡萄干回软、蔓越莓改刀、蜂蜜水和金瓜泥回热。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 31,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 504,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/01-output-prep-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出品与原料预处理",
+    "note": "成品图、葡萄干回软、蔓越莓改刀、蜂蜜水和金瓜泥回热。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "01-output-prep",
+    "groupFilename": "01-output-prep.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 31,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 686,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/01-output-prep-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "蒸制与糯米装模",
+    "note": "泡米、蒸制、调色调味和糯米装模成型流程。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "02-steam-form-rice",
+    "groupFilename": "02-steam-form-rice.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 32,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1116,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/02-steam-form-rice-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "蒸制与糯米装模",
+    "note": "泡米、蒸制、调色调味和糯米装模成型流程。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "02-steam-form-rice",
+    "groupFilename": "02-steam-form-rice.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 32,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1298,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/02-steam-form-rice-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "蒸制与糯米装模",
+    "note": "泡米、蒸制、调色调味和糯米装模成型流程。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "02-steam-form-rice",
+    "groupFilename": "02-steam-form-rice.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 32,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1480,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/02-steam-form-rice-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "蒸制与糯米装模",
+    "note": "泡米、蒸制、调色调味和糯米装模成型流程。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "02-steam-form-rice",
+    "groupFilename": "02-steam-form-rice.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 32,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1662,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/02-steam-form-rice-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "黄米装模与分份",
+    "note": "黄米翻拌、成型、储存、刻痕、分份和加盖备用。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "03-form-cut",
+    "groupFilename": "03-form-cut.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 33,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2091,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/03-form-cut-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "黄米装模与分份",
+    "note": "黄米翻拌、成型、储存、刻痕、分份和加盖备用。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "03-form-cut",
+    "groupFilename": "03-form-cut.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 33,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2273,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/03-form-cut-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "黄米装模与分份",
+    "note": "黄米翻拌、成型、储存、刻痕、分份和加盖备用。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "03-form-cut",
+    "groupFilename": "03-form-cut.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 33,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2455,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/03-form-cut-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "黄米装模与分份",
+    "note": "黄米翻拌、成型、储存、刻痕、分份和加盖备用。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "process",
+    "group": "03-form-cut",
+    "groupFilename": "03-form-cut.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 33,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2637,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/03-form-cut-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出餐与保存",
+    "note": "凉糕切割、整型出餐和赏味期表。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "04-plating-storage",
+    "groupFilename": "04-plating-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 34,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3047,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/04-plating-storage-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出餐与保存",
+    "note": "凉糕切割、整型出餐和赏味期表。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "04-plating-storage",
+    "groupFilename": "04-plating-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 34,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3229,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/04-plating-storage-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出餐与保存",
+    "note": "凉糕切割、整型出餐和赏味期表。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "04-plating-storage",
+    "groupFilename": "04-plating-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 34,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3411,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/04-plating-storage-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "黄米凉糕",
+    "slug": "huang-mi-liang-gao",
+    "section": "出餐与保存",
+    "note": "凉糕切割、整型出餐和赏味期表。",
+    "categoryId": "dessert",
+    "categoryLabel": "甜品·凉糕",
+    "assetKind": "mixed",
+    "group": "04-plating-storage",
+    "groupFilename": "04-plating-storage.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 34,
+    "regionBox": {
+      "x": 55,
+      "y": 120,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3593,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/huang-mi-liang-gao/tiles/04-plating-storage-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "出品切配与分份",
+    "note": "成品图、小黄姜、拍蒜、红尖椒、香芹切配和牛肉片分份。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "mixed",
+    "group": "01-output-prep-portion",
+    "groupFilename": "01-output-prep-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 35,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4052,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/01-output-prep-portion-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "出品切配与分份",
+    "note": "成品图、小黄姜、拍蒜、红尖椒、香芹切配和牛肉片分份。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "mixed",
+    "group": "01-output-prep-portion",
+    "groupFilename": "01-output-prep-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 35,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4234,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/01-output-prep-portion-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "出品切配与分份",
+    "note": "成品图、小黄姜、拍蒜、红尖椒、香芹切配和牛肉片分份。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "mixed",
+    "group": "01-output-prep-portion",
+    "groupFilename": "01-output-prep-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 35,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4416,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/01-output-prep-portion-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "出品切配与分份",
+    "note": "成品图、小黄姜、拍蒜、红尖椒、香芹切配和牛肉片分份。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "mixed",
+    "group": "01-output-prep-portion",
+    "groupFilename": "01-output-prep-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P31-35.jpg",
+    "source_page": 35,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4598,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/01-output-prep-portion-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "炒制出餐",
+    "note": "炒制小料、炒牛肉片和出餐流程。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 5,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 36,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/02-cook-plate-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "炒制出餐",
+    "note": "炒制小料、炒牛肉片和出餐流程。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 5,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 36,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 246,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/02-cook-plate-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "炒制出餐",
+    "note": "炒制小料、炒牛肉片和出餐流程。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 5,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 36,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 402,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/02-cook-plate-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "炒制出餐",
+    "note": "炒制小料、炒牛肉片和出餐流程。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 5,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 36,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 558,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/02-cook-plate-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "小炒草原牛肉",
+    "slug": "xiao-chao-cao-yuan-niu-rou",
+    "section": "炒制出餐",
+    "note": "炒制小料、炒牛肉片和出餐流程。",
+    "categoryId": "stir-fry",
+    "categoryLabel": "小炒",
+    "assetKind": "process",
+    "group": "02-cook-plate",
+    "groupFilename": "02-cook-plate.jpg",
+    "split": {
+      "rows": 5,
+      "cols": 1
+    },
+    "tileRow": 5,
+    "tileCol": 1,
+    "tileIndex": 5,
+    "tileCount": 5,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 36,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 780
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 714,
+      "width": 585,
+      "height": 156
+    },
+    "path": "/images/recipes/xiao-chao-cao-yuan-niu-rou/tiles/02-cook-plate-05.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "出品切配与花生",
+    "note": "成品图、黄瓜返鲜、切配和炸花生米流程。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "mixed",
+    "group": "01-output-prep-peanuts",
+    "groupFilename": "01-output-prep-peanuts.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 37,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1136,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/01-output-prep-peanuts-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "出品切配与花生",
+    "note": "成品图、黄瓜返鲜、切配和炸花生米流程。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "mixed",
+    "group": "01-output-prep-peanuts",
+    "groupFilename": "01-output-prep-peanuts.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 37,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1316,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/01-output-prep-peanuts-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "出品切配与花生",
+    "note": "成品图、黄瓜返鲜、切配和炸花生米流程。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "mixed",
+    "group": "01-output-prep-peanuts",
+    "groupFilename": "01-output-prep-peanuts.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 37,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1496,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/01-output-prep-peanuts-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "出品切配与花生",
+    "note": "成品图、黄瓜返鲜、切配和炸花生米流程。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "mixed",
+    "group": "01-output-prep-peanuts",
+    "groupFilename": "01-output-prep-peanuts.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 37,
+    "regionBox": {
+      "x": 55,
+      "y": 160,
+      "width": 585,
+      "height": 720
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 1676,
+      "width": 585,
+      "height": 180
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/01-output-prep-peanuts-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "堂食与外卖出餐",
+    "note": "堂食拌制出餐和外卖分装图。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "process",
+    "group": "02-dine-in-takeout",
+    "groupFilename": "02-dine-in-takeout.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 38,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2101,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/02-dine-in-takeout-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "堂食与外卖出餐",
+    "note": "堂食拌制出餐和外卖分装图。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "process",
+    "group": "02-dine-in-takeout",
+    "groupFilename": "02-dine-in-takeout.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 38,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2266,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/02-dine-in-takeout-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "堂食与外卖出餐",
+    "note": "堂食拌制出餐和外卖分装图。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "process",
+    "group": "02-dine-in-takeout",
+    "groupFilename": "02-dine-in-takeout.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 38,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2431,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/02-dine-in-takeout-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "胡麻油调黄瓜",
+    "slug": "hu-ma-you-tiao-huang-gua",
+    "section": "堂食与外卖出餐",
+    "note": "堂食拌制出餐和外卖分装图。",
+    "categoryId": "cold-veg",
+    "categoryLabel": "凉菜·拌菜",
+    "assetKind": "process",
+    "group": "02-dine-in-takeout",
+    "groupFilename": "02-dine-in-takeout.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 38,
+    "regionBox": {
+      "x": 55,
+      "y": 150,
+      "width": 585,
+      "height": 660
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 2596,
+      "width": 585,
+      "height": 165
+    },
+    "path": "/images/recipes/hu-ma-you-tiao-huang-gua/tiles/02-dine-in-takeout-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "解冻与蔬菜组合",
+    "note": "羊排、羊前腿、羊前棒解冻和蔬菜组合说明。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "01-thaw-vegetables",
+    "groupFilename": "01-thaw-vegetables.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 39,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 670
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3097,
+      "width": 585,
+      "height": 167
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/01-thaw-vegetables-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "解冻与蔬菜组合",
+    "note": "羊排、羊前腿、羊前棒解冻和蔬菜组合说明。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "01-thaw-vegetables",
+    "groupFilename": "01-thaw-vegetables.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 39,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 670
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3264,
+      "width": 585,
+      "height": 167
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/01-thaw-vegetables-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "解冻与蔬菜组合",
+    "note": "羊排、羊前腿、羊前棒解冻和蔬菜组合说明。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "01-thaw-vegetables",
+    "groupFilename": "01-thaw-vegetables.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 39,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 670
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3431,
+      "width": 585,
+      "height": 167
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/01-thaw-vegetables-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "解冻与蔬菜组合",
+    "note": "羊排、羊前腿、羊前棒解冻和蔬菜组合说明。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "01-thaw-vegetables",
+    "groupFilename": "01-thaw-vegetables.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 39,
+    "regionBox": {
+      "x": 55,
+      "y": 170,
+      "width": 585,
+      "height": 670
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 3598,
+      "width": 585,
+      "height": 167
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/01-thaw-vegetables-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "改刀预烤与汆水",
+    "note": "羊腿改刀、羊排羊腿预烤和羊前棒改刀汆水流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "02-prep-roast-blanch",
+    "groupFilename": "02-prep-roast-blanch.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 40,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4042,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/02-prep-roast-blanch-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "改刀预烤与汆水",
+    "note": "羊腿改刀、羊排羊腿预烤和羊前棒改刀汆水流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "02-prep-roast-blanch",
+    "groupFilename": "02-prep-roast-blanch.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 40,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4224,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/02-prep-roast-blanch-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "改刀预烤与汆水",
+    "note": "羊腿改刀、羊排羊腿预烤和羊前棒改刀汆水流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "02-prep-roast-blanch",
+    "groupFilename": "02-prep-roast-blanch.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 40,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4406,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/02-prep-roast-blanch-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "改刀预烤与汆水",
+    "note": "羊腿改刀、羊排羊腿预烤和羊前棒改刀汆水流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "02-prep-roast-blanch",
+    "groupFilename": "02-prep-roast-blanch.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P36-40.jpg",
+    "source_page": 40,
+    "regionBox": {
+      "x": 55,
+      "y": 140,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 4588,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/02-prep-roast-blanch-04.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "兑汤煮制与分份",
+    "note": "兑汤、熬制、羊排分份、隔夜储存和应急出餐流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "03-soup-cook-portion",
+    "groupFilename": "03-soup-cook-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 1,
+    "tileCol": 1,
+    "tileIndex": 1,
+    "tileCount": 4,
+    "source_ref": "Original/P41-42.jpg",
+    "source_page": 41,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/03-soup-cook-portion-01.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "兑汤煮制与分份",
+    "note": "兑汤、熬制、羊排分份、隔夜储存和应急出餐流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "03-soup-cook-portion",
+    "groupFilename": "03-soup-cook-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 2,
+    "tileCol": 1,
+    "tileIndex": 2,
+    "tileCount": 4,
+    "source_ref": "Original/P41-42.jpg",
+    "source_page": 41,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 272,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/03-soup-cook-portion-02.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "兑汤煮制与分份",
+    "note": "兑汤、熬制、羊排分份、隔夜储存和应急出餐流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "03-soup-cook-portion",
+    "groupFilename": "03-soup-cook-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 3,
+    "tileCol": 1,
+    "tileIndex": 3,
+    "tileCount": 4,
+    "source_ref": "Original/P41-42.jpg",
+    "source_page": 41,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 454,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/03-soup-cook-portion-03.jpg",
+    "cropped": true
+  },
+  {
+    "recipe": "羊排羊腿羊棒煮制",
+    "slug": "yang-pai-yang-tui-yang-bang-zhu-zhi",
+    "section": "兑汤煮制与分份",
+    "note": "兑汤、熬制、羊排分份、隔夜储存和应急出餐流程。",
+    "categoryId": "lamb-braise",
+    "categoryLabel": "牛羊肉·煮制",
+    "assetKind": "process",
+    "group": "03-soup-cook-portion",
+    "groupFilename": "03-soup-cook-portion.jpg",
+    "split": {
+      "rows": 4,
+      "cols": 1
+    },
+    "tileRow": 4,
+    "tileCol": 1,
+    "tileIndex": 4,
+    "tileCount": 4,
+    "source_ref": "Original/P41-42.jpg",
+    "source_page": 41,
+    "regionBox": {
+      "x": 55,
+      "y": 90,
+      "width": 585,
+      "height": 730
+    },
+    "tileBoxOnSource": {
+      "x": 55,
+      "y": 636,
+      "width": 585,
+      "height": 182
+    },
+    "path": "/images/recipes/yang-pai-yang-tui-yang-bang-zhu-zhi/tiles/03-soup-cook-portion-04.jpg",
+    "cropped": true
+  }
+]

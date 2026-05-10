@@ -44,6 +44,11 @@
 - [ ] 批量拆分剩余菜谱到 `docs/recipes/`。
 - [ ] 在 `docs/recipes/index.md` 维护菜品索引；后续可改为脚本生成。
 - [x] 生成菜谱图片素材索引 `docs/reference/image-assets.md` 和机器可读清单 `docs/public/images/recipes/assets.json`。
+- [x] 图片流水线说明 `docs/reference/image-pipeline.md`；裁切覆盖报告 `docs/reference/image-coverage.md`（随脚本自动生成）。
+- [ ] 对照 `docs/reference/image-coverage.md`：为缺页补 `crops` 或写入 `INTENTIONAL_PAGE_SKIP` 并注释原因。
+- [ ] 统一母稿 `RECIPE.md`、裁切 `slug`/菜名、未来 VitePress 路由三处命名（凉皮/面筋、黄牛肉等）。
+- [ ] 为「北京葱油海鲂鱼」等母稿已有但无裁切目录的菜品补框，并在 `CATEGORY_BY_SLUG` 中登记分类。
+- [ ] 本地执行 `node scripts/extract-recipe-assets.mjs` 生成正式 JPG（勿长期依赖 `SKIP_CROP=1`）。
 
 ---
 
@@ -73,7 +78,7 @@
 - [x] `Original/` 策略：仅本地保留，不入公开仓库。
 - [ ] 在 `README.md` 和 `docs/about.md` 说明：公开站不托管原始扫图，只保留来源文件名和页码引用。
 - [ ] 若未来需要展示图片，另建可公开的压缩图目录，例如 `docs/public/images/` 或 `public/source-thumbs/`，不要直接暴露 `Original/`。
-- [x] 当前网站素材使用 `docs/public/images/recipes/`，由 `scripts/extract-recipe-assets.mjs` 从本地 `Original/` 重新生成。
+- [x] 当前网站素材使用 `docs/public/images/recipes/<slug>/tiles/*.jpg`（小图），由 `scripts/extract-recipe-assets.mjs` 从本地 `Original/` 均分裁切生成；清单见 `assets.json` 与 `docs/reference/image-assets.md`。
 - [ ] 建立勘误渠道说明：Issue / PR 需注明菜品名、`source_ref`、`source_pages`、建议修改。
 
 ---
@@ -123,6 +128,14 @@ npm run docs:dev
 npm run docs:build
 ```
 
+**裁切图与索引（不依赖 npm）**：
+
+```bash
+node scripts/extract-recipe-assets.mjs
+SKIP_CROP=1 node scripts/extract-recipe-assets.mjs
+node scripts/extract-recipe-assets.mjs --dry-run
+```
+
 ---
 
-最后更新：2026-05-08
+最后更新：2026-05-10
